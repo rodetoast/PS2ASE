@@ -2,7 +2,7 @@
 
 ## RC2 (2026-11-27)
 
-**Candidate only. No operating Release, Latest, signed catalog, or employee rollout change.**
+**Test-only GitHub Pre-release. Not Latest and not an employee rollout. No operating release or signed catalog change.**
 
 | Field | Value |
 |---|---|
@@ -10,13 +10,16 @@
 | app_id / version | `ps2ase` / `0.3.7` |
 | release_id | `0.3.7-rc2-eadff73` |
 | Product source | [eadff73280bfb7b9dd491af406d6c3d4385e6e5a](https://github.com/rodetoast/PS2ASE/commit/eadff73280bfb7b9dd491af406d6c3d4385e6e5a) on `codex/photoshop-2027-candidate-20261124`; later docs-only changes are not build inputs |
-| Local transfer source | `C:/Dev/PS2ASE-release-0.3.7-rc2-20261127/ps2ase--0.3.7-rc2-eadff73.zip`; copy the exact ZIP and `SHA256SUMS.txt` to the test PC via an approved transfer channel. No remote artifact was uploaded here. |
+| Test download (2026-12-01) | [GitHub Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc2-eadff73) · [ZIP](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc2-eadff73/ps2ase--0.3.7-rc2-eadff73.zip) · [SHA256SUMS.txt](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc2-eadff73/SHA256SUMS.txt) |
+| Local original | `C:/Dev/PS2ASE-release-0.3.7-rc2-20261127/ps2ase--0.3.7-rc2-eadff73.zip`; not rebuilt for publication |
 | ZIP bytes / SHA-256 | 59,384,190 / `4990E0D607B0C23F608F9EB71B9FF73580D93EE9BF99F59521F1E71D233CE1DB` |
 | EXE bytes / SHA-256 | 59,797,103 / `EF956480C0769C924D18B19A73F3F02206258C5BA68F7557D3C70857226925F4` |
 | ZIP root / entrypoint | `bridge_ui.exe` and `RELEASE_v0.3.7.md` only; launch `bridge_ui.exe` from its installation directory |
 | Build | Windows x64 PyInstaller 6.22.3 Onefile with bootloader Splash; Python 3.12.14, PySide6 6.12.0, Pillow 13.0.0 |
 
 `handoff.json`, `SHA256SUMS.txt`, and `archive-check.json` are beside the ZIP. Build/smoke logs, caches, and test profiles are not part of the delivery. The RC1 local EXE and ZIP still match their recorded hashes.
+
+Both uploaded assets were downloaded again from the draft and then from the public HTTPS URLs. Their sizes and SHA-256 values matched the local originals. The public ZIP's embedded EXE also matched. The checksum asset is 183 bytes, SHA-256 `35A6B37861B4E44ECAB36BCDD8F4178E4DC1614D9DFDF2C431ED934CBDC6C17D`. The tag resolves to the product source above; the source repository had no Latest before or after publication.
 
 - Preserve `%APPDATA%/Ase-PS-Bridge` (settings/logs), `%APPDATA%/Aseprite` (scripts/keys/permissions), and writable `temp/` beside the EXE. Stop Bridge before switching its files; do not close host apps or remove data as part of an update. Retain the existing launcher install and working directory contract.
 - RC2 compares installed scripts to bundled files but does not install or update scripts or F4/F5 at startup. Use the guide or Settings to confirm the change after Aseprite closes; preserve backups, conflict checks and existing Trust. Script access prompts are answered in Aseprite. Photoshop JSX warnings remain enabled unless the user chooses otherwise.
@@ -25,7 +28,7 @@
 
 ### Test PC: exact RC2 package
 
-1. Copy only the candidate ZIP/checksums and verify both SHA-256 values and sizes before launch. Extract to a separate writable Windows x64 folder; do not replace RC1 or the installed operational version.
+1. Download the ZIP and checksums above. Verify the ZIP before extraction and then verify the root `bridge_ui.exe` against the `dist/bridge_ui.exe` line in the checksum file. Extract to a separate writable Windows x64 folder; do not replace RC1 or the installed operational version.
 2. Use an isolated APPDATA profile and synthetic data. Verify bootloader Splash handoff, first-run language/guide, icon, font, tutorial images, exercise files and startup with existing settings. Compare settings and Aseprite script/key files across startup to confirm there are no unapproved writes.
 3. With the test Aseprite closed, explicitly approve installation or update. Verify script hashes against the product commit and verify shortcut/backup behavior. Use only the test profile to approve script access, then verify F5 practice and F4 on active/closed Unicode practice tabs. Check that guide completion and restart preserve unrelated clipboard data.
 4. Report package SHA, Windows/Aseprite versions and outcomes. If Photoshop is unavailable, leave packaged Photoshop transfer pending; confirm on the development PC only if needed, with an isolated Normal Copy/Paste case and direct user confirmation of any host prompt.

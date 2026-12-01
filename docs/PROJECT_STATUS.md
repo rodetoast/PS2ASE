@@ -20,6 +20,8 @@ Aseprite 스크립트·단축키는 시작 시 변경하지 않습니다. 설치
 
 **RC2 Windows 후보** `0.3.7-rc2-eadff73`를 로컬에 제작했습니다. 최종 소스 전체 자동 테스트 158개, Windows x64 Onefile의 아카이브·리소스·ZIP 해시 및 격리된 offscreen 시작을 확인했습니다. [런처 인계와 테스트 PC 절차](RELEASE_0.3.7_HANDOFF.md#rc2-2026-11-27), [릴리스 노트](../RELEASE_v0.3.7.md).
 
+2026-12-01에 기존 파일을 재빌드 없이 [테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc2-eadff73)로 공유했습니다. 공개 다운로드의 ZIP·체크섬 크기와 SHA-256이 원본과 일치했고, Latest는 변경되지 않았습니다.
+
 **검증 경계** 이슈 #1·#2는 독립 소스 재검증을 통과해 닫혔습니다. 기존 Photoshop 2027·Aseprite 실기동 결과를 재사용했습니다. RC2 패키지의 테스트 PC 설치·초기 설정·실제 호스트 전송과 Photoshop 2026 이하 실기동은 이번에 확인하지 않았습니다. 운영 0.3.6 및 RC1은 유지했고 운영 게시는 하지 않았습니다.
 
 ## 패키징과 다음 단계
