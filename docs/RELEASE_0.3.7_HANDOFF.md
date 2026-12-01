@@ -37,7 +37,12 @@ Product acceptance and the isolated launcher installation checks are complete. [
 
 ### Launcher acceptance results (2026-12-01)
 
-[Windows launcher evidence](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod16 / Toast9 signed baselines and the exact RC3 bytes were verified. In isolated Windows roots, the original package passed update from 0.3.6, clean install, actual executable startup, active-app update protection, corrupted-package rejection, early cancellation, and interrupted commit recovery with the same RC3 retry. The reconstructed Toast Bridge path and existing shortcut command passed. An explicit Create Shortcut action after the display-name change creates a second differently named link; existing links continue to work. Operating signing, Draft, and publishing remain pending separate approval. The next proposed Rod sequence is 17 if Latest is still 16.
+[Windows launcher evidence](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod16 / Toast9 signed baselines and the exact RC3 bytes were verified. In isolated Windows roots, the original package passed update from 0.3.6, clean install, actual executable startup, active-app update protection, corrupted-package rejection, early cancellation, and interrupted commit recovery with the same RC3 retry. The reconstructed Toast Bridge path and existing shortcut command passed. An explicit Create Shortcut action after the display-name change creates a second differently named link; existing links continue to work. The isolated result was accepted as the release basis. See the production publication below.
+
+
+### Rod17 production publication (2026-12-01)
+
+[Rod catalog 17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017), release ID `464392452`, is the Rod Latest. The original RC3 ZIP, 59,384,136 bytes and SHA-256 `1fb75f6656c44b2f92106e97f3f30ce420248456a18e5168c865dab8122c851b`, is distributed as version 0.3.7 under `ps2ase`. Both Draft and public downloads passed asset hash and operational Ed25519 verification. Rod16 and Toast Bridge provider policies accepted Rod17. Toast9, trial11, Setup, launcher binaries and the four other tools were preserved. Employee PC rollout and post-publication host operation were outside this run. The user accepted the additional link on explicit shortcut recreation. [Publication evidence and asset hashes](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01).
 
 ## RC2 (2026-11-27)
 

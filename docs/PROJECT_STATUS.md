@@ -4,19 +4,19 @@
 
 아티스트가 Photoshop과 Aseprite 사이에서 레이어와 프레임을 주고받습니다.
 
-- 개발 소스 표시명 **Photoshop ↔ Aseprite** · 운영 0.3.6 표시명 **Ase-PS Bridge Pro** · 런처 app_id `ps2ase`
+- 현재 Rod 표시명 **Photoshop ↔ Aseprite** · Toast9에 남은 기존 표시명 **Ase-PS Bridge Pro** · 런처 app_id `ps2ase`
 - 기술 구성 Python, PySide6, Windows pywin32/Photoshop JSX, PyInstaller
 - 구현 기능 로컬 파일을 통한 레이어 전송과 프레임·정렬 지원
 
 ## 배포 상태
 
-**0.3.6** · `0.3.6-team-6e84645` · `ps2ase--0.3.6-team-6e84645.zip` (onefile) · 실행 파일 `bridge_ui.exe`. [Rod 운영 카탈로그](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000016)
+**0.3.7** · `0.3.7-rc3-ac0d5d9` · `ps2ase--0.3.7-rc3-ac0d5d9.zip` (onefile) · 실행 파일 `bridge_ui.exe`. [Rod 운영 카탈로그17](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000017)
 
-소스 저장소의 독립 Latest Release는 확인되지 않았습니다.
+검증한 원본 RC3가 정식 운영 바이트입니다. ZIP 59,384,136 bytes, SHA-256 `1fb75f6656c44b2f92106e97f3f30ce420248456a18e5168c865dab8122c851b`. 기존 Toast9 카탈로그의 PS2ASE는 0.3.6이며 Bridge가 Rod17을 조회할 수 있습니다. 제품 저장소의 RC3 Release는 기존 시험용 Pre-release입니다. [공개 자산 및 호환 검증](https://github.com/rodetoast/creative-group-launcher/blob/codex/workspace-refinement-20261125/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md#rod17-운영-배포-2026-12-01)
 
 ## 런처 사전 배포 검증 (2026-12-01)
 
-[RC3 런처 검증 결과](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod 및 격리 Toast Bridge에서 0.3.6 → 0.3.7, 새 설치, 실행 중 차단, 실패 복구 및 같은 RC3 재설치를 확인했습니다. 기존 링크는 보존됩니다. 이름 변경 후 사용자가 명시적으로 다시 만들면 링크가 하나 더 생깁니다. 운영은 0.3.6이며 Rod17 후보는 별도 승인 대기입니다.
+[RC3 런처 검증 결과](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod 및 격리 Toast Bridge에서 0.3.6 → 0.3.7, 새 설치, 실행 중 차단, 실패 복구 및 같은 RC3 재설치를 확인했습니다. 기존 링크는 보존됩니다. 이름 변경 후 사용자가 명시적으로 다시 만들면 링크가 하나 더 생깁니다. 격리 Windows 결과를 정식 Rod17 게시 근거로 재사용했습니다. 직원 PC 적용 및 게시 후 호스트 기능 시험은 미확인입니다.
 
 ## 개발과 검증
 
@@ -32,7 +32,7 @@ Aseprite 스크립트·단축키는 시작 시 변경하지 않습니다. 설치
 
 **독립 검증 완료** [최종 RC3 독립 Windows 검증](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300983306)에서 공개 패키지 해시, RC2 설정 사본을 사용한 시작, Lua·키맵 보존 및 실제 연습 문서 열기 안내가 통과했습니다. 기존 RC2 설치·Trust 및 개발 PC의 RC3 Photoshop 2027 양방향·PSD 실습 결과를 재사용했습니다. 물리 단축키와 Photoshop 2026 이하 실기동은 반복하지 않았습니다. 중앙 이슈 #1~#3은 모두 닫혔습니다.
 
-**런처 인계** [0.3.6 → 0.3.7 수락 시험 계획](RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037)을 준비했습니다. 런처 업그레이드·신규 설치·실패 복구는 아직 시험하지 않았습니다. Rod16·Toast9을 보존하며 운영 카탈로그와 직원 배포 변경은 별도 승인 사항입니다.
+**런처 인계** [0.3.6 → 0.3.7 수락 시험](RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037)과 위 결과를 참조하세요. Rod17 공개 이후에도 기존 방식을 사용해 런처에서 설치·업데이트할 수 있습니다.
 
 ## 패키징과 다음 단계
 
