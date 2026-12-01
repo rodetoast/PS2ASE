@@ -1,5 +1,26 @@
 # Launcher handoff: ps2ase 0.3.7 candidate
 
+## RC3 (2026-12-01)
+
+**Local candidate ready for test-only Pre-release. Not uploaded, not Latest, and not an operating release.**
+
+| Field | Value |
+|---|---|
+| Product / app_id / version | Photoshop ↔ Aseprite / `ps2ase` / `0.3.7` |
+| release_id / reserved test tag | `0.3.7-rc3-ac0d5d9` / `v0.3.7-rc3-ac0d5d9` (not created) |
+| Product source | `ac0d5d96c4f33859f18e191e3eef63cc280fd1f2` on `codex/photoshop-2027-candidate-20261124` |
+| Local package root | `C:/Dev/PS2ASE-release-0.3.7-rc3-20261201/` |
+| `ps2ase--0.3.7-rc3-ac0d5d9.zip` | 59,384,136 bytes / SHA-256 `1FB75F6656C44B2F92106E97F3F30CE420248456A18E5168C865DAB8122C851B` |
+| `dist/bridge_ui.exe` | 59,797,488 bytes / SHA-256 `688716F07540EBE689FCA6B3766780363551748D0869B23BCBB7BC47842538A2` |
+| ZIP / launch | Windows x64 PyInstaller Onefile, ZIP root contains only `bridge_ui.exe` and `RELEASE_v0.3.7.md`. Launch EXE from installation directory. |
+
+Use the existing RC2 transfer procedure when explicitly approved: create a source-repo test-only Pre-release at the RC3 product commit with Latest disabled; attach the ZIP and `SHA256SUMS.txt` only; verify both by authenticated draft and public downloads. Do not promote RC2 or reuse its tag. Keep `%APPDATA%/Ase-PS-Bridge`, `%APPDATA%/Aseprite` and writable `temp/` beside the EXE. Do not alter operating release, signed catalog, Trust or other approvals. RC1 and RC2 local packages retained their original EXE/ZIP hashes.
+
+- Text only: Korean, English and Japanese refer to the real Aseprite copy practice document without an incorrect PNG label. The PSD uses the existing four-layer instructions; the genuine PNG fallback still has its PNG instructions.
+- Verified on the developer PC: 39 guide tests, 5 Aseprite batch tests using the EXE's extracted resources, start-up in a disposable profile, ZIP and embedded EXE integrity, PE x64 metadata, Splash and 15 assets byte-identical with RC2.
+- The actual RC3 Windows EXE, Photoshop 2027 (28.0.0) and Aseprite 1.3.18.6 passed Normal in both directions. Used the real Windows clipboard, host CLI/COM, and native Bridge controls with synthetic documents only. Visible RGBA, alpha and positions matched. The EXE opened the bundled PSD copy and exported four selected layers; its bundled F4 Lua pasted the four cels in Aseprite batch with matching per-layer pixels, order and coordinates. During practice the native clipboard text hash, change number and ordinary Bridge job listing stayed unchanged.
+- Aseprite used batch for these transfers, not physical F4/F5. Did not rerun the nine frame/alignment combinations, independent test-PC installer/Trust tests, older Photoshop versions or all DPI conditions. Reuse the [RC2 package evidence](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217) for unchanged paths.
+
 ## RC2 (2026-11-27)
 
 **Test-only GitHub Pre-release. Not Latest and not an employee rollout. No operating release or signed catalog change.**
