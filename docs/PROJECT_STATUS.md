@@ -10,9 +10,13 @@
 
 ## 배포 상태
 
-**0.3.6** · `0.3.6-team-6e84645` · `ps2ase--0.3.6-team-6e84645.zip` (onefile) · 실행 파일 `bridge_ui.exe`. [Rod 운영 카탈로그](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000015)
+**0.3.6** · `0.3.6-team-6e84645` · `ps2ase--0.3.6-team-6e84645.zip` (onefile) · 실행 파일 `bridge_ui.exe`. [Rod 운영 카탈로그](https://github.com/rodetoast/creative-group-releases/releases/tag/rodetoast-catalog-000016)
 
 소스 저장소의 독립 Latest Release는 확인되지 않았습니다.
+
+## 런처 사전 배포 검증 (2026-12-01)
+
+[RC3 런처 검증 결과](https://github.com/rodetoast/creative-group-launcher/blob/2a98b9cabb4a8d35d2f11bc4445af45ab72464fd/docs/PS2ASE_0.3.7_LAUNCHER_ACCEPTANCE.ko.md). Rod 및 격리 Toast Bridge에서 0.3.6 → 0.3.7, 새 설치, 실행 중 차단, 실패 복구 및 같은 RC3 재설치를 확인했습니다. 기존 링크는 보존됩니다. 이름 변경 후 사용자가 명시적으로 다시 만들면 링크가 하나 더 생깁니다. 운영은 0.3.6이며 Rod17 후보는 별도 승인 대기입니다.
 
 ## 개발과 검증
 
