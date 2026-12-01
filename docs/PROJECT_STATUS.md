@@ -26,7 +26,9 @@ Aseprite 스크립트·단축키는 시작 시 변경하지 않습니다. 설치
 
 **RC3 테스트 공유** 기존 패키지를 재빌드하지 않고 [테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc3-ac0d5d9)로 게시했습니다. [ZIP](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/ps2ase--0.3.7-rc3-ac0d5d9.zip)과 [SHA256SUMS.txt](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/SHA256SUMS.txt)의 공개 재다운로드 크기·SHA-256이 원본과 일치했습니다. Latest, 운영 0.3.6과 RC1·RC2는 변경하지 않았습니다.
 
-**검증 경계** [RC2 독립 Windows 시험](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217)의 설치·업데이트·Trust·클립보드 결과를 재사용했습니다. RC3의 물리 단축키, 테스트 PC 독립 시험, Photoshop 2026 이하를 재시험하지 않았습니다.
+**독립 검증 완료** [최종 RC3 독립 Windows 검증](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300983306)에서 공개 패키지 해시, RC2 설정 사본을 사용한 시작, Lua·키맵 보존 및 실제 연습 문서 열기 안내가 통과했습니다. 기존 RC2 설치·Trust 및 개발 PC의 RC3 Photoshop 2027 양방향·PSD 실습 결과를 재사용했습니다. 물리 단축키와 Photoshop 2026 이하 실기동은 반복하지 않았습니다. 중앙 이슈 #1~#3은 모두 닫혔습니다.
+
+**런처 인계** [0.3.6 → 0.3.7 수락 시험 계획](RELEASE_0.3.7_HANDOFF.md#launcher-acceptance-036-to-037)을 준비했습니다. 런처 업그레이드·신규 설치·실패 복구는 아직 시험하지 않았습니다. Rod16·Toast9을 보존하며 운영 카탈로그와 직원 배포 변경은 별도 승인 사항입니다.
 
 ## 패키징과 다음 단계
 
