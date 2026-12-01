@@ -757,6 +757,25 @@ class InitialSetupGuideTests(unittest.TestCase):
         self.assertTrue(dialog.probe_open.isHidden())
         self.assertFalse(dialog.probe_folder.isHidden())
 
+    def test_copy_practice_open_notice_does_not_call_aseprite_document_a_png(self):
+        for language, document in (("ko", "\uc5f0\uc2b5 \ubb38\uc11c"),
+                                   ("en", "practice document"),
+                                   ("ja", "\u7df4\u7fd2\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8")):
+            with self.subTest(language=language):
+                dialog = self.guide(language)
+                dialog.set_step(dialog.ASEPRITE)
+                dialog.ase_test.setEnabled(True)
+                with patch.object(dialog, "request_probe_runtime"):
+                    dialog.start_probe()
+                self.addCleanup(dialog._probe_dir.cleanup)
+                self.assertEqual(Path(dialog._probe_path).suffix, ".aseprite")
+                dialog._probe_open_requested = True
+                dialog.refresh_probe()
+                self.assertFalse(dialog.probe_open_note.isHidden())
+                self.assertIn(document, dialog.probe_open_note.text())
+                self.assertNotIn("PNG", dialog.probe_open_note.text())
+                self.assertIn("PNG", dialog.lang["f4_lesson"])
+
     def test_probe_navigation_cleans_only_probe_and_preserves_session_results(self):
         dialog = self.guide()
         dialog.set_step(dialog.ASEPRITE)
