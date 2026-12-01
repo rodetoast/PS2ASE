@@ -2,19 +2,22 @@
 
 ## RC3 (2026-12-01)
 
-**Local candidate ready for test-only Pre-release. Not uploaded, not Latest, and not an operating release.**
+**Published as a test-only GitHub Pre-release. Not Latest and not an operating release or employee rollout.**
 
 | Field | Value |
 |---|---|
 | Product / app_id / version | Photoshop ↔ Aseprite / `ps2ase` / `0.3.7` |
-| release_id / reserved test tag | `0.3.7-rc3-ac0d5d9` / `v0.3.7-rc3-ac0d5d9` (not created) |
+| release_id / test tag | `0.3.7-rc3-ac0d5d9` / `v0.3.7-rc3-ac0d5d9` |
 | Product source | `ac0d5d96c4f33859f18e191e3eef63cc280fd1f2` on `codex/photoshop-2027-candidate-20261124` |
+| Test download | [Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc3-ac0d5d9) · [ZIP](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/ps2ase--0.3.7-rc3-ac0d5d9.zip) · [SHA256SUMS.txt](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/SHA256SUMS.txt) |
 | Local package root | `C:/Dev/PS2ASE-release-0.3.7-rc3-20261201/` |
 | `ps2ase--0.3.7-rc3-ac0d5d9.zip` | 59,384,136 bytes / SHA-256 `1FB75F6656C44B2F92106E97F3F30CE420248456A18E5168C865DAB8122C851B` |
 | `dist/bridge_ui.exe` | 59,797,488 bytes / SHA-256 `688716F07540EBE689FCA6B3766780363551748D0869B23BCBB7BC47842538A2` |
 | ZIP / launch | Windows x64 PyInstaller Onefile, ZIP root contains only `bridge_ui.exe` and `RELEASE_v0.3.7.md`. Launch EXE from installation directory. |
 
-Use the existing RC2 transfer procedure when explicitly approved: create a source-repo test-only Pre-release at the RC3 product commit with Latest disabled; attach the ZIP and `SHA256SUMS.txt` only; verify both by authenticated draft and public downloads. Do not promote RC2 or reuse its tag. Keep `%APPDATA%/Ase-PS-Bridge`, `%APPDATA%/Aseprite` and writable `temp/` beside the EXE. Do not alter operating release, signed catalog, Trust or other approvals. RC1 and RC2 local packages retained their original EXE/ZIP hashes.
+Both original files were uploaded without rebuilding and verified by authenticated draft and unauthenticated HTTPS downloads. The checksum file is 183 bytes, SHA-256 `9A1BD96368B60D83B33A6CA8661895C94AC886F72D861887B56E9F439F6B4B44`. GitHub's tag resolves to the source commit above. Latest and RC2 release assets were unchanged.
+
+On the test PC, verify the downloaded ZIP and then the root `bridge_ui.exe` against the `dist/bridge_ui.exe` line in the checksum file. Use a separate writable folder and test profile. For launcher testing, preserve `%APPDATA%/Ase-PS-Bridge`, `%APPDATA%/Aseprite` and writable `temp/` beside the EXE. Do not alter the operating release, signed catalog, Trust or other approvals.
 
 - Text only: Korean, English and Japanese refer to the real Aseprite copy practice document without an incorrect PNG label. The PSD uses the existing four-layer instructions; the genuine PNG fallback still has its PNG instructions.
 - Verified on the developer PC: 39 guide tests, 5 Aseprite batch tests using the EXE's extracted resources, start-up in a disposable profile, ZIP and embedded EXE integrity, PE x64 metadata, Splash and 15 assets byte-identical with RC2.

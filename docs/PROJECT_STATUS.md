@@ -24,7 +24,9 @@ Aseprite 스크립트·단축키는 시작 시 변경하지 않습니다. 설치
 
 **RC3 Windows 후보** `0.3.7-rc3-ac0d5d9`를 제작했습니다. 한·영·일 실습 안내 문구만 바꿨습니다. 가이드 39개 및 EXE 내장 리소스를 사용한 Aseprite 배치 5개 통과. 실제 RC3 EXE의 Photoshop 2027 Normal 양방향과 내장 PSD 네 레이어 실습, 실습의 Windows 클립보드 격리를 확인했습니다. [RC3 해시, 검증 범위 및 공유 인계](RELEASE_0.3.7_HANDOFF.md#rc3-2026-12-01).
 
-**검증 경계** [RC2 독립 Windows 시험](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217)의 설치·업데이트·Trust·클립보드 결과를 재사용했습니다. RC3의 물리 단축키, 테스트 PC 독립 시험, Photoshop 2026 이하를 재시험하지 않았습니다. 운영 0.3.6과 RC1·RC2는 유지했고 RC3의 테스트 Pre-release와 운영 게시는 하지 않았습니다.
+**RC3 테스트 공유** 기존 패키지를 재빌드하지 않고 [테스트 전용 Pre-release](https://github.com/rodetoast/PS2ASE/releases/tag/v0.3.7-rc3-ac0d5d9)로 게시했습니다. [ZIP](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/ps2ase--0.3.7-rc3-ac0d5d9.zip)과 [SHA256SUMS.txt](https://github.com/rodetoast/PS2ASE/releases/download/v0.3.7-rc3-ac0d5d9/SHA256SUMS.txt)의 공개 재다운로드 크기·SHA-256이 원본과 일치했습니다. Latest, 운영 0.3.6과 RC1·RC2는 변경하지 않았습니다.
+
+**검증 경계** [RC2 독립 Windows 시험](https://github.com/rodetoast/southpaw-development-hub/issues/3#issuecomment-7300482217)의 설치·업데이트·Trust·클립보드 결과를 재사용했습니다. RC3의 물리 단축키, 테스트 PC 독립 시험, Photoshop 2026 이하를 재시험하지 않았습니다.
 
 ## 패키징과 다음 단계
 
